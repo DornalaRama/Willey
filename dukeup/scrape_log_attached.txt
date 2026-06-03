@@ -1,0 +1,4 @@
+[2026-04-28 14:55:44] Unique issue URLs to process: 18
+[2026-04-28 14:55:44] Attaching to Chrome at 127.0.0.1:9222
+[2026-04-28 14:57:03] Unique issue URLs to process: 18
+[2026-04-28 14:57:03] Attaching to Chrome at 127.0.0.1:9222

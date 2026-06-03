@@ -1,0 +1,154 @@
+[
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1799905222,
+    "name": "STYXKEY-country",
+    "value": "IN"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1803725766,
+    "name": "STYXKEY-region",
+    "value": "ind"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1780049850,
+    "name": "_fbp",
+    "value": "fb.1.1768369127996.1875196387"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1799905160,
+    "name": "OptanonAlertBoxClosed",
+    "value": "2026-01-14T05:39:20.148Z"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": false,
+    "expiry": 1806833848,
+    "name": "_ga",
+    "value": "GA1.1.1983779090.1768369159"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1806833850,
+    "name": "FPID",
+    "value": "FPID2.2.AFFg6SQ9iid5d5z5o5MvVg%2BWhqqnblw6qBFKm8Ei%2BYw%3D.1768369159"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1776145171,
+    "name": "FPAU",
+    "value": "1.2.971503353.1768369130"
+  },
+  {
+    "domain": ".journals.sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1798193442,
+    "name": "MAID",
+    "value": "cbE8TrqQ3n62z44O9bqqnw=="
+  },
+  {
+    "domain": ".journals.sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1806833851,
+    "name": "dmd-tag",
+    "value": "6ac687c0-f52b-11f0-8710-cfdb161d40a1"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1780049850,
+    "name": "_gtmeec",
+    "value": "eyJlbSI6ImIyMWJkZjI2NmE1YmVkYzIzZGM3ZDA4ZGE1ODg2NWMwOTUwZTdiZjM1YTRkODkzOGZjODYyNjRjZWFiMDMzYTIiLCJzdCI6IjQ2OTE1MTFiNmJlZDIzZTUyMWRiYzY0MWMzNTIzMjljMjdmOGRmYmFiMWNlY2IzY2NlNDE4NmU5ZmVlMzVkNGMifQ%3D%3D"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1803731473,
+    "name": "ph_phc_lRjLLAqY28nfIBUvd29OG31zhVGnTB70hKWzE6uAtDS_posthog",
+    "value": "%7B%22%24device_id%22%3A%22019c6b8e-bb27-7ea7-bdd1-b66a87e38ad3%22%2C%22distinct_id%22%3A%22019c6b8e-bb27-7ea7-bdd1-b66a87e38ad3%22%2C%22%24sesid%22%3A%5B1772195473596%2C%22019c9f14-e8c2-7962-beda-b21bcf62871f%22%2C1772195473596%5D%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22%24direct%22%2C%22u%22%3A%22https%3A%2F%2Fwww.sagepub.com%2F%22%7D%2C%22%24user_state%22%3A%22anonymous%22%7D"
+  },
+  {
+    "domain": ".journals.sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1798193442,
+    "name": "MACHINE_LAST_SEEN",
+    "value": "2026-02-28T02%3A10%3A01.560-08%3A00"
+  },
+  {
+    "domain": ".journals.sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 0,
+    "name": "JSESSIONID",
+    "value": "DA0392D6D0F15C64A33A76EA2E67DFBD"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1772345446,
+    "name": "FPLC",
+    "value": "czVQQ%2FFIEnuqzqp3HDlXtcyxT6yx22panpWxBSnzDjXaYPSAbiYa6lGrERrjy%2BS6Ke3X5DgEBnedYra8fFWdOXASESeEdmBT9h8W47EIgxa1yWm0Qep2MQ%2F5T9BkVg%3D%3D"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1803809848,
+    "name": "OptanonConsent",
+    "value": "isGpcEnabled=0&datestamp=Sat+Feb+28+2026+15%3A47%3A28+GMT%2B0530+(India+Standard+Time)&version=202511.1.0&browserGpcFlag=0&isIABGlobal=false&hosts=&consentId=645ae283-d9c5-4c38-a641-bf03f1dfae06&interactionCount=1&isAnonUser=1&landingPath=NotLandingPage&groups=C0002%3A1%2CC0003%3A1%2CC0001%3A1%2CC0004%3A1&intType=1&geolocation=IN%3BTG&AwaitingReconsent=false"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": false,
+    "expiry": 1806833848,
+    "name": "_ga_60R758KFDG",
+    "value": "GS2.1.s1772273445$o19$g1$t1772273848$j59$l0$h335341069"
+  },
+  {
+    "domain": ".journals.sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 0,
+    "name": "dmd-sid4",
+    "value": "{%22id%22:%22c0134a70-148d-11f1-bc9e-e5d12ec89f17%22%2C%22timestamp%22:1772273406000%2C%22lastUpdate%22:1772273810000}"
+  },
+  {
+    "domain": ".sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1803809853,
+    "name": "ph_phc_eWsyjpARYCokZ3CnHoZ1wPOmMTTEozbbc2dMeK9wMCS_posthog",
+    "value": "%7B%22%24device_id%22%3A%22019c94ad-57ff-7ca9-bbe1-9af170727e27%22%2C%22distinct_id%22%3A%22019c94ad-57ff-7ca9-bbe1-9af170727e27%22%2C%22%24sesid%22%3A%5B1772273853358%2C%22019ca3ba-aabf-7f26-8e13-3a36da29f1e2%22%2C1772273445552%5D%2C%22%24initial_person_info%22%3A%7B%22r%22%3A%22https%3A%2F%2Fjournals.sagepub.com%2F%3F__cf_chl_tk%3Do1nEkI97tWDbgMlvs.0yCPRA3hG2G2g7OJbwT8EvRjM-1772020863-1.0.1.1-hK9tgGAfgP8Bb.hotPhVTI_ko.TlYrFemIx79Ty2Rcc%22%2C%22u%22%3A%22https%3A%2F%2Fjournals.sagepub.com%2F%22%7D%2C%22%24user_state%22%3A%22anonymous%22%7D"
+  },
+  {
+    "domain": ".journals.sagepub.com",
+    "path": "/",
+    "secure": true,
+    "expiry": 1803809443,
+    "name": "cf_clearance",
+    "value": "Xb6qA9MOmzz7YN3IPpFVtRb8oG6hb59WCzQYtSlnlH0-1772273402-1.2.1.1-Azm9.e4VrdbWuhfuYCoU3ZFxhdjLAR4tqUeXLHxddRXRyE43u6mRb1xgMy7SmKzXlC.dk3CBP2xVGnYZl0oeNq8hbD1YWKMqc_DDkpwAcB22YuzUsIvhGoKsPTY7NVJwHSHItFsM17X8nKn3XxSFxqFuPVe40pqGBbpIaXOwnmMAo2ZfgmVi32LBs7m6NHFg4YB5YxIqnDaXQgpuN6KojCZ5E1b7733bj_RMOYlFJIkAIEu4r_4yeZShC7nHydc7"
+  }
+]
